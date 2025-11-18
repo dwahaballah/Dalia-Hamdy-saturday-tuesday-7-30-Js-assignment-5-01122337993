@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+      <div class="container">
+        <a class="navbar-brand fs-3 fw-bold text-info" href="#">Weather</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto gap-3">
+            <li class="nav-item">
+              <a
+                class="nav-link active bg-info px-3 rounded-pill text-light"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Live Cameras</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Photos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- SEARCH SECTION -->
+    <section class="banner py-5 text-center">
+      <div class="container d-flex justify-content-center gap-2">
+        <input
+          id="searchInput"
+          type="text"
+          class="form-control form-control-lg rounded-pill px-4"
+          placeholder="Enter city name..."
+          value="Cairo"
+          pre-fill
+          Cairo
+          --
+        />
+        <button id="searchBtn" class="btn btn-warning btn-lg rounded-pill">
+          Find
+        </button>
+      </div>
+    </section>
+
+    <!-- WEATHER CARDS -->
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="card text-center h-100 p-3 bg-card" id="today">
+            <p class="text-muted mt-5">Search a city to see the weather</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card text-center h-100 p-3 bg-card-alt" id="tomorrow">
+            <p class="text-muted mt-5">Search a city to see the weather</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card text-center h-100 p-3 bg-card" id="after">
+            <p class="text-muted mt-5">Search a city to see the weather</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="social-icons d-flex justify-content-center gap-3 mb-4">
+      <a
+        href="#"
+        class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center"
+        style="width: 40px; height: 40px"
+      >
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a
+        href="#"
+        class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center"
+        style="width: 40px; height: 40px"
+      >
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a
+        href="#"
+        class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center"
+        style="width: 40px; height: 40px"
+      >
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a
+        href="#"
+        class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center"
+        style="width: 40px; height: 40px"
+      >
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+
+    <!-- SUBSCRIBE SECTION -->
+    <div class="subscribe-section py-5 bg-dark text-light">
+      <p>Enter your email to subscribe...</p>
+      <div class="subscribe-form">
+        <input type="email" placeholder="Your email" />
+        <button>Subscribe</button>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+body {
+  background-color: #1e202b;
+  color: white;
+}
+
+.banner {
+  background-image: url('./banner.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-card {
+  background-color: #323544;
+}
+
+.bg-card-alt {
+  background-color: #262936;
+}
+
+.card img {
+  width: 75px;
+}
+
+/* Subscribe Section */
+.subscribe-section {
+  text-align: center;
+}
+
+.subscribe-section p {
+  color: #34495e;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.subscribe-form {
+  display: flex;
+  max-width: 400px;
+  margin: 0 auto;
+  gap: 10px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #bdc3c7;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.subscribe-form input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.subscribe-form button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.subscribe-form button:hover {
+  background: #2980b9;
+}
+
+.social-icons {
+  gap: 2;
+}
+
+.social-icons .btn {
+  width: 35px;
+  height: 35px;
+}
